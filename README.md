@@ -60,14 +60,26 @@ I selected a decision threshold of 0.50 because it helps identify most approved 
 The Logistic Regression model achieved 86.18% test accuracy and successfully classified loan applications into Approved and Rejected categories.
 
 ## Repository Contents
-- Jupyter Notebook
-- Dataset
-- README.md
-- Confusion Matrix
-- ROC Curve
-- Actual vs Predicted Graph
-- Loan Distribution Graph
-- Decision Log
+- `app.py` – Interactive Streamlit dashboard
+- `requirements.txt` – Python dependencies for Streamlit deployment
+- `.streamlit/config.toml` – Streamlit theme & server configuration
+- `RCA_Activity02.ipynb` – Jupyter Notebook
+- `loandataset.csv` – Dataset
+- `README.md`
+
+## Running & Deploying the Streamlit Dashboard
+
+### Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+### Deploy to Streamlit Community Cloud
+1. Push this repository (`app.py`, `requirements.txt`, `loandataset.csv`, `.streamlit/config.toml`) to GitHub.
+2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+3. Click **New app**, select your repository, branch (`main`), and set **Main file path** to `app.py`.
+4. Click **Deploy**.
 
 ## Reference
 [Complexiota](https://github.com/complexiota)
